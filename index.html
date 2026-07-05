@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#08080A" />
+  <title>Onboarding · Creator Founder</title>
+  <meta name="description" content="Formulario de onboarding de Creator Founder. Completa tus datos con el máximo detalle para que construyamos tu roadmap personalizado." />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Creator Founder" />
+  <meta property="og:title" content="Onboarding · Creator Founder" />
+  <meta property="og:description" content="Completa tu onboarding para que construyamos tu roadmap dentro de Creator Founder." />
+  <meta property="og:image" content="assets/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Onboarding · Creator Founder" />
+  <meta name="twitter:image" content="assets/logo.png" />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <!-- Tipografía: Open Sauce One (Fontsource · jsDelivr) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5/400.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5/500.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5/600.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/open-sauce-one@5/700.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <div class="ob" id="top">
+    <!-- Barra superior: logo + progreso -->
+    <header class="quiz__bar">
+      <div class="container quiz__bar-inner">
+        <a class="nav__logo" href="#top" aria-label="Creator Founder">
+          <img src="assets/logo.png" alt="Creator Founder" height="22" />
+        </a>
+        <div class="quiz__progress" id="obProgress" role="progressbar" aria-label="Progreso del onboarding" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span style="width:0%"></span></div>
+      </div>
+    </header>
+
+    <main class="ob__body container" id="obBody" role="main"><!-- render JS --></main>
+  </div>
+
+  <script src="onboarding.js?v=2"></script>
+</body>
+</html>
